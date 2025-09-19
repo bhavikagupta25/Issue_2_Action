@@ -156,3 +156,6 @@ For a deeper dive into the project's architecture, API, and specific integration
 *   [**Inngest Integration**](./docs/inngest-integration.md)
 *   [**Privacy Policy**](./PRIVACY.md)
 *   [**Terms of Service**](./TERMS.md)
+
+*   ## 9. Owner-
+*   Bhavika Gupta
